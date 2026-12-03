@@ -6,16 +6,11 @@ namespace RandomMonkeys.Towers
     class Tier_Any : BaseMonkey
     {
         public override string Description => "Random Tier";
-
         public override bool DontAddToShop => false;
-
         public override string DisplayName => "Random Tier";
-
         protected override string IconName => "TierAny";
-
-        protected override int Index => Options.randomIndex;
-        protected override int Order => 3;
-
+        internal override int Index => Options.randomIndex;
+        protected override int Order => 8;
         public override ModSettingHotkey Hotkey => BloonsMod.Main.RandomAny;
     }
 }

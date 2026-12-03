@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>RandomMonkeys</RootNamespace>
+    <AssemblyName>BTD6RandomMonkeys</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RunPostBuildEvent>OnOutputUpdated</RunPostBuildEvent>
+  </PropertyGroup>
+  <Import Project="..\btd6.targets" />
+  <ItemGroup>
+    <Reference Include="$(Il2CppAssemblies)\Il2CppNinjaKiwi.Localization.dll" Private="false"/>
+  </ItemGroup>
+</Project>

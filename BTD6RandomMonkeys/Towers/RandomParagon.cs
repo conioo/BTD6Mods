@@ -6,17 +6,11 @@ namespace RandomMonkeys.Towers
     class RandomParagon : BaseMonkey
     {
         public override string Description => "Random Paragon";
-
         public override bool DontAddToShop => false;
-
         public override string DisplayName => "Random Paragon";
-
         protected override string IconName => "Paragon";
-
-        protected override int Index => Options.paragonIndex;
-        protected override int Order => 1;
-
+        internal override int Index => Options.paragonIndex;
+        protected override int Order => 9;
         public override ModSettingHotkey Hotkey => BloonsMod.Main.RandomParagon;
-
     }
 }

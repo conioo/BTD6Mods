@@ -34,7 +34,7 @@
             Adds 5 new random monkeys that draw to each tier, additionally adds two fully random monkeys, normal - that draws all tiers, lite - that draws up to tier 4.
         </td>
         <td width="11%">
-            <a href="https://raw.githubusercontent.com/conioo/BTD6Mods/main/BTD6RandomMonkeys/RandomMonkeys.dll"><img alt="Download" src="https://github.com/doombubbles/BTD6-Mods/blob/main/download_small.png?raw=true"></a>
+            <a href="https://raw.githubusercontent.com/conioo/BTD6Mods/main/BTD6RandomMonkeys/BTD6RandomMonkeys.dll"><img alt="Download" src="https://github.com/doombubbles/BTD6-Mods/blob/main/download_small.png?raw=true"></a>
         </td>
     </tr>
     <tr>

@@ -1,19 +1,40 @@
-﻿
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 
 namespace RandomMonkeys.DefaultOptions
 {
+    public enum RandomRollKind
+    {
+        None = -1,
+        Tier0 = 0,
+        Tier1 = 1,
+        Tier2 = 2,
+        Tier3 = 3,
+        Tier4 = 4,
+        Tier5 = 5,
+        TierAnyLite = 6,
+        TierAny = 7,
+        Hero = 8,
+        Paragon = 9,
+        SubTower = 10
+    }
+
+    public enum HeroLevelRollMode
+    {
+        Fixed,
+        Random,
+        RoundScaled
+    }
+
+    public enum ParagonDegreeRollMode
+    {
+        Fixed,
+        Random,
+        Weighted,
+        RoundScaled
+    }
+
     static public class Options
     {
-        //public static int DefaultCostTier_0 = 550;
-        //public const int DefaultCostTier_1 = 950;
-        //public const int DefaultCostTier_2 = 1600;
-        //public const int DefaultCostTier_3 = 3300;
-        //public const int DefaultCostTier_4 = 7800;
-        //public const int DefaultCostTier_5 = 40000;
-        //public const int DefaultCostTierAny = 6150;
-        //public const int DefaultCostTierAnyLite = 2900;
-
         public static List<int> DefaultProbabilityRandomTier = new List<int>
         {
             8,

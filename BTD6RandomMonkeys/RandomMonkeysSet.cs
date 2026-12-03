@@ -6,8 +6,10 @@ namespace RandomMonkeys.Set
     {
         public override string DisplayName => "Random";
         public override string Container => "ItemsContainer";
-        public override string Button => "ItemsContainer";
+        public override string Button => "RandomButton";
         public override string ContainerLarge => "ItemsContainer";
         public override string Portrait => "ItemsContainer";
+        public override bool AllowInRestrictedModes => false;
+        public override bool ShowInMonkeysScreen => true;
     }
 }
