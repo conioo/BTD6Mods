@@ -10,6 +10,14 @@
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
   </ItemGroup>
+  <ItemGroup>
+    <Reference Include="$(BloonsTD6)\MelonLoader\Il2CppAssemblies\Il2CppNinjaKiwi.Localization.dll" Private="false" />
+    <EmbeddedResource Include="Models\*.obj" />
+    <EmbeddedResource Include="Audio\*.wav" />
+  </ItemGroup>
 	<Import Project="..\btd6.targets" />
+  <ItemGroup>
+    <EmbeddedResource Remove="Screenshots\**" />
+  </ItemGroup>
 
 </Project>

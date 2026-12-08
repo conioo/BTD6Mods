@@ -540,38 +540,6 @@ namespace RandomMonkeys.BloonsMod
         }
     }
 
-    [HarmonyPatch(typeof(TowerManager), nameof(TowerManager.CanUpgradeTower))]
-    internal static class TowerManager_CanUpgradeTower_Patch
-    {
-        [HarmonyPrefix]
-        private static bool Prefix(Tower tower, ref bool __result)
-        {
-            if (Main.BlockUpgrades && RandomTowerTracker.IsUpgradeBlockedRandomTower(tower))
-            {
-                __result = false;
-                return false;
-            }
-
-            return true;
-        }
-    }
-
-    [HarmonyPatch(typeof(TowerManager), nameof(TowerManager.CanUpgradeTowerParagon))]
-    internal static class TowerManager_CanUpgradeTowerParagon_Patch
-    {
-        [HarmonyPrefix]
-        private static bool Prefix(Tower tower, ref bool __result)
-        {
-            if (Main.BlockUpgrades && RandomTowerTracker.IsUpgradeBlockedRandomTower(tower))
-            {
-                __result = false;
-                return false;
-            }
-
-            return true;
-        }
-    }
-
     [HarmonyPatch(typeof(TowerManager), nameof(TowerManager.UpgradeTower))]
     internal static class TowerManager_UpgradeTower_Patch
     {

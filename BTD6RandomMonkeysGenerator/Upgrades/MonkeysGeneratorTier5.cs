@@ -1,8 +1,5 @@
 ﻿using BTD_Mod_Helper.Api.Towers;
-using BTD_Mod_Helper.Extensions;
 using Il2CppAssets.Scripts.Models.Towers;
-using Il2CppAssets.Scripts.Models.Towers.Projectiles.Behaviors;
-using Il2CppAssets.Scripts.Unity;
 
 namespace BTD6RandomMonkeysGenerator.Upgrades
 {
@@ -12,22 +9,13 @@ namespace BTD6RandomMonkeysGenerator.Upgrades
 
         public override int Tier => 5;
 
-        public override int Cost => 120000;
+        public override int Cost => 68000;
 
-        public override string Description => "Throws tier 5 random monkeys, increase lifespan";
+        public override string Description => "Guarantees 100% Tier 5 random monkeys (100s lifespan), +2 active cap, and a rare Hero (10%) or Paragon (5%) high-roll.";
 
         public override void ApplyUpgrade(TowerModel towerModel)
         {
-            var spawnerAttack = towerModel.GetAttackModel();
-
-            var createModel = spawnerAttack.weapons[0].projectile.GetBehavior<CreateTowerModel>();
-
-            var addMonkey = Game.instance.model.GetTowerModel(TowerType.DartMonkey).Duplicate();
-
-            addMonkey.cost = 0;
-            addMonkey.name = Main.CodeTier5;
-
-            createModel.tower = addMonkey;
+            MonkeysGenerator.ConfigureUpgradeSpawner(towerModel, Main.CodeTier5);
         }
 
         public override string DisplayName => "Generator Tier 5";

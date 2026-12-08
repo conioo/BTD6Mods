@@ -31,7 +31,8 @@
             <h2>Random monkeys</h2>
         </td>
         <td>
-            Adds 5 new random monkeys that draw to each tier, additionally adds two fully random monkeys, normal - that draws all tiers, lite - that draws up to tier 4.
+            Adds mystery shop cards for Tier 0–5 towers, Random Tier / Lite, Random Hero, and Random Paragon, plus roll value popups, one-time rerolls, and auto-shuffle.<br>
+            <a href="BTD6RandomMonkeys/README.md"><strong>Details &amp; Screenshots →</strong></a>
         </td>
         <td width="11%">
             <a href="https://raw.githubusercontent.com/conioo/BTD6Mods/main/BTD6RandomMonkeys/BTD6RandomMonkeys.dll"><img alt="Download" src="https://github.com/doombubbles/BTD6-Mods/blob/main/download_small.png?raw=true"></a>
@@ -55,7 +56,8 @@
             <h2>Random monkeys generator</h2>
         </td>
         <td>
-            Adds a new unique monkey that generates disappearing random monkeys around it.
+            Adds a custom tower with full Top/Middle/Bottom paths, a Paragon, animated 3D models, and custom audio that generates temporary random monkeys around itself.<br>
+            <a href="BTD6RandomMonkeysGenerator/README.md"><strong>Details, Upgrades &amp; 3D Renders →</strong></a>
         </td>
         <td width="11%">
             <a href="https://raw.githubusercontent.com/conioo/BTD6Mods/main/BTD6RandomMonkeysGenerator/BTD6RandomMonkeysGenerator.dll"><img alt="Download" src="https://github.com/doombubbles/BTD6-Mods/blob/main/download_small.png?raw=true"></a>

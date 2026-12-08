@@ -2,13 +2,13 @@
 {
     public static class ModHelperData
     {
-        public const string Version = "1.0.8";
-        public const string WorksOnVersion = "55";
+        public const string Version = "2.0.0";
+        public const string WorksOnVersion = "58.0";
 
 
         public const string Name = "MonkeysGenerator";
 
-        public const string Description = "Adds a new monkey which generates random monkeys around itself";
+        public const string Description = "Adds the Monkeys Generator tower with 3 upgrade paths, Paragon, abilities, buffs, and Mod Settings.";
 
         public const string RepoOwner = "conioo";
         public const string RepoName = "BTD6Mods";

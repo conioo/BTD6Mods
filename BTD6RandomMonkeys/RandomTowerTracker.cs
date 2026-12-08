@@ -60,7 +60,11 @@ namespace RandomMonkeys.BloonsMod
 
         public static bool IsRandomTower(Tower tower)
         {
-            return tower != null && TrackedTowers.ContainsKey(tower.Id.Id);
+            return tower != null
+                   && !tower.WasCollected
+                   && tower.Pointer != IntPtr.Zero
+                   && !tower.IsDestroyed
+                   && TrackedTowers.ContainsKey(tower.Id.Id);
         }
 
         public static bool TryGetEntry(Tower tower, out RandomTowerEntry entry)

@@ -11,6 +11,7 @@
   </PropertyGroup>
   <Import Project="..\btd6.targets" />
   <ItemGroup>
+    <EmbeddedResource Remove="Screenshots\**" />
     <Reference Include="$(Il2CppAssemblies)\Il2CppNinjaKiwi.Localization.dll" Private="false"/>
   </ItemGroup>
 </Project>
